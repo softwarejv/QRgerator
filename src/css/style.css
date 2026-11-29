@@ -18,6 +18,7 @@ header{
     background-color: var(--header-color);
 }
 
+
 main{
     height: calc(100vh - 100px);
     width: 100vw;
