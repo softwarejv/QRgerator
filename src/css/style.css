@@ -1,3 +1,10 @@
+:root {
+  --bg-color: #0f172a;
+  --header-color: #1e293b;
+  --ink: #f1f5f9;
+  --ink-hover: #896ecd;
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -8,7 +15,7 @@ header{
     margin-top: 0px;
     height: 100px;
     width: 100%;
-    background-color: #0f172a;
+    background-color: var(--header-color);
 }
 
 main{
@@ -17,7 +24,7 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgb(0, 0, 0);
+    background-color: var(--bg-color);
 }
 
 .QRcode-creator{
@@ -44,42 +51,16 @@ main{
     box-shadow: none !important; /* remove o azul do bootstrap */
 }
 
-/**
-*                                                  ,-.
-*                                               ("O_)
-*                                              / `-/
-*                                             /-. /
-*                                            /   )
-*                                           /   /  
-*                              _           /-. /
-*                             (_)"-._     /   )
-*                               "-._ "-'""( )/    
-*                                   "-/"-._" `. 
-*                                    /     "-.'._
-*                                   /\       /-._"-._
-*                    _,---...__    /  ) _,-"/    "-(_)
-*                ___<__(|) _   ""-/  / /   /
-*                 '  `----' ""-.   \/ /   /
-*                               )  ] /   /
-*                       ____..-'   //   /                       )
-*                   ,-""      __.,'/   /   ___                 /,
-*                  /    ,--""/  / /   /,-""   """-.          ,'/
-*                 [    (    /  / /   /  ,.---,_   `._   _,-','
-*                  \    `-./  / /   /  /       `-._  """ ,-'
-*                   `-._  /  / /   /_,'            ""--"
-*                       "/  / /   /"         
-*                       /  / /   /
-*                      /  / /   /  o!O
-*                     /  |,'   /  
-*                    :   /    /
-*                    [  /   ,'   "Blackadder"
-*                    | /  ,'
-*                    |/,-'
-*                    P'  ____   _                                     
-*   / __ \ (_) ___   __ _  ___  ___ _ ____      __
-*  / / _` || |/ _ \ / _` |/ _ \/ __| '_ \ \ /\ / /
-* | | (_| || | (_) | (_| | (_) \__ \ |_) \ V  V / 
-*  \ \__,_|/ |\___/ \__,_|\___/|___/ .__/ \_/\_/  
-*   \____/__/                      |_|          
-*                  @ j o a o s p w
-*/
+abbr > a {
+  color: var(--ink);
+  font-size: 1.5rem;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+abbr > a:hover {
+  color: var(--ink-hover);
+}
+
+/* @ j o a o s p w */
